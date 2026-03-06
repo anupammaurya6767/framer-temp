@@ -1,0 +1,16 @@
+{
+  "description": "Maps remote image URLs to local paths under src/assets/images/. Run scripts/download-assets.js then scripts/use-local-assets.js.",
+  "baseUrl": "https://framerusercontent.com/images/",
+  "images": {
+    "GfGkADagM4KEibNcIiRUWlfrR0.jpg": "gradient-hero-blue.jpg",
+    "POpTLGuLzTuWYxuEYrRGJD678.jpg": "card-default-clearpath.jpg",
+    "6mcf62RlDfRfU61Yg5vb2pefpi4.png": "noize-texture.png",
+    "YRuh4U5ThvXtO2fvm6HWgEZuE4.svg": "mask-shape-1.svg",
+    "XzHb5S2N4RU9GakyQhgQX2XqY6w.svg": "mask-shape-2.svg",
+    "4hAvhj6oDkzuyTUlP4waQ9M3jSw.svg": "mask-shape-3.svg",
+    "agG6Okd0A3EnSoWvrfS3Z8yBFE.png": "favicon.png",
+    "RFPOTqcGwSfoY4uYMdDmHjOcwzA.png": "apple-touch-icon.png",
+    "JYyHLJk6tynAA79CPkFLZdbStAU.png": "og-share-image.png"
+  },
+  "localBasePath": "assets/images"
+}
